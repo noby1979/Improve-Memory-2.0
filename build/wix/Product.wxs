@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Improve Memory 2.0 (Windows 11 offline edition) - MSI product definition.
+
+  InstallScope="perMachine", x64 package: installs for all users by default
+  under C:\Program Files\Improve Memory 2.0 (administrator rights required).
+  The install folder is user-selectable: the setup dialog shows INSTALLDIR
+  in an editable path field plus a "Change..." button that opens the
+  standard folder browser, so the app can be installed on any drive and
+  folder. The app's payload files are 32-bit but run fine under WOW64.
+  Because the legacy app saves Options.ini / Stats / StatsList next to
+  MMaster.exe, a deferred custom action grants the Users group Modify
+  (inherited) on the install folder - see GrantModifyAccess below.
+  Browser emulation is set machine-wide under
+  HKLM\SOFTWARE\WOW6432Node\... so every user's 32-bit process reads it.
+
+  The same setup dialog carries a "Create a Desktop shortcut" checkbox
+  bound to the DESKTOPSHORTCUT public property. DESKTOPSHORTCUT defaults
+  to 1, so the Desktop shortcut is created unless the user unticks the
+  box (silent installs can pass DESKTOPSHORTCUT=0 to skip it). The Start
+  Menu shortcut is always created. (This replaces the older per-user
+  LocalAppData package, v2.0.0.0; same UpgradeCode, so a same-user major
+  upgrade removes the old per-user install.)
+
+  Build: build\wix\build-msi.ps1  (WiX 3.14, see BUILD-README.txt)
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*"
+           Name="Improve Memory 2.0"
+           Language="1033"
+           Version="2.1.0.0"
+           Manufacturer="Perfect Memory"
+           UpgradeCode="B14C95C2-93A7-4A90-9E3D-A0926911842A">
+
+    <Package Id="*"
+             Keywords="Improve Memory, memorisation, training, exam, cards, Windows 11"
+             Description="Improve Memory 2.0 (Windows 11 offline edition)"
+             Comments="Offline memory training: Training, Exam, Cards test, Statistics and Options. Local start page - no Internet needed. Choose any install folder. Desktop shortcut created by default (untick the installer checkbox or pass DESKTOPSHORTCUT=0 to skip)."
+             Manufacturer="Perfect Memory"
+             InstallerVersion="500"
+             Compressed="yes"
+             Platform="x64"
+             InstallScope="perMachine" />
+
+    <MajorUpgrade AllowSameVersionUpgrades="yes"
+                  DowngradeErrorMessage="A newer version of [ProductName] is already installed." />
+
+    <Media Id="1" Cabinet="product.cab" EmbedCab="yes" />
+
+    <Icon Id="AppIcon" SourceFile="..\portable\Improve Memory 2.0\MMaster.exe" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon" />
+
+    <!-- Desktop shortcut ON by default: the dialog checkbox starts
+         ticked; unticking it clears the property and the component
+         condition below then skips the shortcut. -->
+    <Property Id="DESKTOPSHORTCUT" Value="1" />
+
+    <!-- Indirection required by the MSI PathEdit control (same pattern
+         as the WixUI InstallDirDlg): the path field is bound to
+         WIXUI_INSTALLDIR, whose value is the NAME of the real directory
+         property. A PathEdit bound directly to INSTALLDIR makes the
+         dialog fail at runtime (MSI error 2818). -->
+    <Property Id="WIXUI_INSTALLDIR" Value="INSTALLDIR" />
+
+    <!-- Directory tree: default per-machine install root under Program
+         Files. ProgramFiles64Folder + candle -arch:x64 (build-msi.ps1)
+         place it in C:\Program Files (not (x86)) and make INSTALLDIR and
+         its subdirectories 64-bit directories, matching the x64
+         components. INSTALLDIR is user-editable in the setup dialog, so
+         the app can go to any drive/folder. -->
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="DesktopFolder" Name="Desktop" />
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLDIR" Name="Improve Memory 2.0" />
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="AppProgramMenuFolder" Name="Improve Memory 2.0" />
+      </Directory>
+    </Directory>
+
+    <!--
+      IE11 browser emulation (11001) for the embedded Trident WebBrowser
+      control, set machine-wide so every user's 32-bit process reads it.
+      The explicit WOW6432Node path is the view a 32-bit process on 64-bit
+      Windows reads. Without this, very old IE emulation produced the
+      blocking "Script Error" dialog. Removed automatically on uninstall.
+    -->
+    <Component Id="CmpRegistryEmulation" Directory="INSTALLDIR" Guid="1775F5AE-41CE-4575-9F11-72198592BF13">
+      <RegistryKey Root="HKLM"
+                   Key="SOFTWARE\WOW6432Node\Microsoft\Internet Explorer\Main\FeatureControl\FEATURE_BROWSER_EMULATION">
+        <RegistryValue Type="integer" Name="MMaster.exe" Value="11001" KeyPath="yes" />
+        <RegistryValue Type="integer" Name="hh.exe" Value="11001" />
+      </RegistryKey>
+    </Component>
+
+    <!-- Shortcuts. WorkingDirectory = install folder, so all relative
+         payload paths (window.html, Modules\, Pictures\, .chm) resolve.
+         Start Menu shortcut: always. Desktop shortcut: by default
+         (DESKTOPSHORTCUT=1 above), created only when DESKTOPSHORTCUT is
+         still set (dialog checkbox, or msiexec property). The
+         REMOVE="ALL" arm of the condition makes sure an uninstall
+         launched without the property still selects the component and
+         therefore removes the shortcut it created. -->
+    <Component Id="CmpShortcuts" Directory="INSTALLDIR" Guid="3AA6D553-0DCA-4FCF-BC43-1A7DBF392048">
+      <CreateFolder Directory="INSTALLDIR" />
+      <RegistryKey Root="HKLM" Key="Software\Perfect Memory\Improve Memory 2.0">
+        <RegistryValue Type="string" Name="StartMenuShortcut" Value="1" KeyPath="yes" />
+      </RegistryKey>
+      <Shortcut Id="StartMenuShortcut"
+                Directory="AppProgramMenuFolder"
+                Name="Improve Memory 2.0"
+                WorkingDirectory="INSTALLDIR"
+                Target="[INSTALLDIR]MMaster.exe"
+                Icon="AppIcon"
+                Description="Improve Memory 2.0 (Windows 11 offline edition)" />
+      <RemoveFolder Id="RemoveAppProgramMenuFolder" Directory="AppProgramMenuFolder" On="uninstall" />
+    </Component>
+
+    <Component Id="CmpDesktopShortcut" Directory="INSTALLDIR" Guid="BF32AB03-1DD1-40D6-8375-ECF207367EF0">
+      <Condition>DESKTOPSHORTCUT OR REMOVE="ALL"</Condition>
+      <RegistryKey Root="HKLM" Key="Software\Perfect Memory\Improve Memory 2.0">
+        <RegistryValue Type="string" Name="DesktopShortcut" Value="1" KeyPath="yes" />
+      </RegistryKey>
+      <Shortcut Id="DesktopShortcut"
+                Directory="DesktopFolder"
+                Name="Improve Memory 2.0"
+                WorkingDirectory="INSTALLDIR"
+                Target="[INSTALLDIR]MMaster.exe"
+                Icon="AppIcon"
+                Description="Improve Memory 2.0 (Windows 11 offline edition)" />
+    </Component>
+
+    <Feature Id="MainFeature" Title="Improve Memory 2.0" Level="1">
+      <ComponentRef Id="CmpRegistryEmulation" />
+      <ComponentRef Id="CmpShortcuts" />
+      <ComponentRef Id="CmpDesktopShortcut" />
+      <ComponentGroupRef Id="AppFiles" />
+    </Feature>
+
+    <!--
+      Legacy-app folder permissions: MMaster.exe saves Options.ini /
+      Stats / StatsList next to itself, which Program Files otherwise
+      forbids for standard users. Grant Users Modify (inherited by new
+      files/folders) on the install folder after files are laid down.
+      Deferred + Impersonate="no" runs elevated in this per-machine
+      install; Return="ignore" so an ACL failure never fails setup.
+    -->
+    <!-- No Condition attr exists on WiX 3 CustomAction/sequence Custom;
+         running it again on repair is harmless, and on uninstall it is
+         a no-op against the folder being removed (Return="ignore"). -->
+    <!-- "[INSTALLDIR]." (trailing dot) is deliberate: [INSTALLDIR] ends in
+         a backslash, and a trailing \" inside quotes escapes the closing
+         quote for icacls (error 123). The \. suffix resolves to the same
+         directory without the trailing-backslash quoting bug. -->
+    <CustomAction Id="GrantModifyAccess"
+                  Directory="INSTALLDIR"
+                  ExeCommand="icacls.exe &quot;[INSTALLDIR].&quot; /grant *S-1-5-32-545:(OI)(CI)M /T /Q /C"
+                  Execute="deferred"
+                  Impersonate="no"
+                  Return="ignore" />
+    <InstallExecuteSequence>
+      <Custom Action="GrantModifyAccess" After="InstallFiles" />
+    </InstallExecuteSequence>
+
+    <!-- Sequence the custom dialog after WelcomeEulaDlg (1298) in the
+         UI sequence, otherwise the EndDialog jump to it is ignored.
+         Condition NOT Installed: the dialog (with its install-path
+         field) only makes sense for a fresh install, not maintenance. -->
+    <InstallUISequence>
+      <Show Dialog="DesktopShortDlg" After="WelcomeEulaDlg">NOT Installed</Show>
+    </InstallUISequence>
+
+    <!-- WixUI_Minimal flow: WelcomeEulaDlg (license + accept + Install)
+         is shown first, and its Install button normally starts the
+         install immediately. Merging a control into WelcomeEulaDlg
+         fails (duplicate Dialog symbol from the wixlib), and a merged
+         Minimal dialog would in any case be skipped by its sequence
+         condition when a license is present - so redirect WelcomeEula's
+         Install to our own DesktopShortDlg (Publish below; Order=1
+         wins over the library's EndDialog Return), which carries the
+         install-path field, the Desktop-shortcut checkbox and its own
+         Install/Back buttons. -->
+    <UIRef Id="WixUI_Minimal" />
+    <UIRef Id="WixUI_ErrorProgressText" />
+    <WixVariable Id="WixUILicenseRtf" Value="License.rtf" />
+
+    <!-- Setup options dialog reached from the license page:
+         - Folder (PathEdit) edits INSTALLDIR (through the required
+           WIXUI_INSTALLDIR indirection); the "Change..." button spawns
+           the library BrowseDlg to pick any drive and folder. No
+           SetTargetPath publish: it made the Install button silently
+           dead here; the execute sequence re-costs with the final
+           INSTALLDIR value anyway, so the edited path is honoured.
+         - [INSTALLDIR] is resolved by CostFinalize, which runs before
+           the dialogs in the UI sequence, so the field starts with the
+           real default (C:\Program Files\Improve Memory 2.0\).
+         - DESKTOPSHORTCUT defaults to 1 (Property above), so the
+           checkbox starts ticked; untick it to skip the Desktop
+           shortcut. Silent installs can pass DESKTOPSHORTCUT=0.
+         - No banner Bitmap: the full-dialog static bitmap reliably
+           painted over the text and checkbox controls (MSI's z-order
+           among controls without explicit Order values is not
+           dependable), so the dialog stays on the plain dialog
+           background to keep every control readable. -->
+    <UI>
+      <Dialog Id="DesktopShortDlg" X="50" Y="50" Width="370" Height="266" Title="Improve Memory 2.0 Setup">
+        <Control Id="Title" Type="Text" X="15" Y="6" Width="340" Height="30" Text="{\WixUI_Font_Title}[ProductName] Setup" />
+        <Control Id="Description" Type="Text" X="15" Y="45" Width="340" Height="20" Text="{\WixUI_Font_Normal}Click Install to install Improve Memory 2.0." />
+        <Control Id="FolderLabel" Type="Text" X="15" Y="78" Width="340" Height="15" NoPrefix="yes" Text="{\WixUI_Font_Normal}Install folder (type a path on any drive, or click Change):" />
+        <Control Id="Folder" Type="PathEdit" X="15" Y="95" Width="280" Height="18" Property="WIXUI_INSTALLDIR" Indirect="yes" />
+        <Control Id="ChangeFolder" Type="PushButton" X="300" Y="95" Width="55" Height="17" Text="&amp;Change..." />
+        <Control Id="CreateDesktopShortcutCB"
+                 Type="CheckBox"
+                 X="15" Y="207" Width="340" Height="18"
+                 Property="DESKTOPSHORTCUT"
+                 Text="Create a Desktop shortcut"
+                 CheckBoxValue="1" />
+        <Control Id="Back" Type="PushButton" X="156" Y="243" Width="56" Height="17" Text="&amp;Back" />
+        <Control Id="Install" Type="PushButton" X="212" Y="243" Width="80" Height="17" Default="yes" Text="&amp;Install" />
+        <Control Id="Cancel" Type="PushButton" X="304" Y="243" Width="56" Height="17" Text="Cancel" />
+      </Dialog>
+
+      <!-- Folder browser: the WixUI library's standard BrowseDlg is
+           already linked in through WixUI_Minimal/WixUI_Common, so it
+           is simply spawned here. It operates through the
+           _BrowseProperty indirection: our Change button sets it to
+           INSTALLDIR, and BrowseDlg's OK button commits the picked
+           folder with SetTargetPath. -->
+
+      <Publish Dialog="WelcomeEulaDlg" Control="Install" Event="EndDialog" Value="DesktopShortDlg" Order="1" />
+      <Publish Dialog="WelcomeEulaDlg" Control="InstallNoShield" Event="EndDialog" Value="DesktopShortDlg" Order="1" />
+      <Publish Dialog="DesktopShortDlg" Control="ChangeFolder" Property="_BrowseProperty" Value="[WIXUI_INSTALLDIR]" Order="1">1</Publish>
+      <Publish Dialog="DesktopShortDlg" Control="ChangeFolder" Event="SpawnDialog" Value="BrowseDlg" Order="2">1</Publish>
+      <Publish Dialog="DesktopShortDlg" Control="Install" Event="EndDialog" Value="Return" Order="999" />
+      <!-- NewDialog (not EndDialog) for dialog-to-dialog navigation, as
+           in the WixUI library: EndDialog only accepts Return/Exit here,
+           any other argument fails at runtime with MSI error 2818. -->
+      <Publish Dialog="DesktopShortDlg" Control="Back" Event="NewDialog" Value="WelcomeEulaDlg" Order="1" />
+      <Publish Dialog="DesktopShortDlg" Control="Cancel" Event="SpawnDialog" Value="CancelDlg" Order="1" />
+    </UI>
+  </Product>
+</Wix>

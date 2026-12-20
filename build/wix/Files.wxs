@@ -1,0 +1,619 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Fragment>
+    <DirectoryRef Id="INSTALLDIR">
+      <Directory Id="Dir0001" Name="Modules">
+        <Component Id="Cmp0006" Guid="949ba197-88d6-5d7c-8a9c-bcb8be2272c8">
+          <File Id="Fil0006" Name="ABC.txt" Source="..\portable\Improve Memory 2.0\Modules\ABC.txt" />
+        </Component>
+        <Component Id="Cmp0007" Guid="386a0e22-cc13-5daf-be79-e692f898166b">
+          <File Id="Fil0007" Name="english.txt" Source="..\portable\Improve Memory 2.0\Modules\english.txt" />
+        </Component>
+        <Component Id="Cmp0008" Guid="3a6e5f4a-bd03-5079-be6d-c09fa459da8e">
+          <File Id="Fil0008" Name="Internet_Competition.txt" Source="..\portable\Improve Memory 2.0\Modules\Internet_Competition.txt" />
+        </Component>
+        <Component Id="Cmp0009" Guid="521c4a35-a6ee-5360-9e6f-2dba0d0e6e4e">
+          <File Id="Fil0009" Name="Numbers_0-99.txt" Source="..\portable\Improve Memory 2.0\Modules\Numbers_0-99.txt" />
+        </Component>
+        <Component Id="Cmp0010" Guid="3208574f-34d4-59fc-b081-3abf359b4582">
+          <File Id="Fil0010" Name="Numbers_0-999.txt" Source="..\portable\Improve Memory 2.0\Modules\Numbers_0-999.txt" />
+        </Component>
+      </Directory>
+      <Directory Id="Dir0002" Name="Pictures">
+        <Directory Id="Dir0003" Name="cards">
+          <Component Id="Cmp0094" Guid="b6f3d17f-a18e-54b7-927d-1d1e182d0785">
+            <File Id="Fil0094" Name="1.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\1.jpg" />
+          </Component>
+          <Component Id="Cmp0095" Guid="d2ac320e-6a7f-5644-b5f7-d84483ac3949">
+            <File Id="Fil0095" Name="10.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\10.jpg" />
+          </Component>
+          <Component Id="Cmp0096" Guid="f78c91e8-cfa2-5329-9fcc-144ac45a3e32">
+            <File Id="Fil0096" Name="11.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\11.jpg" />
+          </Component>
+          <Component Id="Cmp0097" Guid="d1939dc5-1c60-56cf-bd35-a0e755eb54fa">
+            <File Id="Fil0097" Name="12.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\12.jpg" />
+          </Component>
+          <Component Id="Cmp0098" Guid="40ba92aa-1181-5dd8-9508-a6f661e8d922">
+            <File Id="Fil0098" Name="13.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\13.jpg" />
+          </Component>
+          <Component Id="Cmp0099" Guid="e3b0c470-cde6-55b8-916f-fd1586c1c2f8">
+            <File Id="Fil0099" Name="14.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\14.jpg" />
+          </Component>
+          <Component Id="Cmp0100" Guid="bde37f65-669d-5e14-bca1-ea30833f90dd">
+            <File Id="Fil0100" Name="15.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\15.jpg" />
+          </Component>
+          <Component Id="Cmp0101" Guid="23b584c3-f02c-5560-b3a1-95e071fb2c8e">
+            <File Id="Fil0101" Name="16.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\16.jpg" />
+          </Component>
+          <Component Id="Cmp0102" Guid="4c84294e-baeb-5f9d-9cb8-4231825e4e86">
+            <File Id="Fil0102" Name="17.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\17.jpg" />
+          </Component>
+          <Component Id="Cmp0103" Guid="a72bb3f8-1887-5ce2-aac0-8d7007a089aa">
+            <File Id="Fil0103" Name="18.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\18.jpg" />
+          </Component>
+          <Component Id="Cmp0104" Guid="ea163642-33c7-57a7-9174-78b3b96a040c">
+            <File Id="Fil0104" Name="19.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\19.jpg" />
+          </Component>
+          <Component Id="Cmp0105" Guid="d95ed3be-350b-5ea3-9585-d8c69a7e510f">
+            <File Id="Fil0105" Name="2.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\2.jpg" />
+          </Component>
+          <Component Id="Cmp0106" Guid="cc0cb62a-6aa6-5a2d-91f0-3e415d67b2cb">
+            <File Id="Fil0106" Name="20.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\20.jpg" />
+          </Component>
+          <Component Id="Cmp0107" Guid="6b17d52d-5960-5fe4-ade1-8ecb095b36e7">
+            <File Id="Fil0107" Name="21.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\21.jpg" />
+          </Component>
+          <Component Id="Cmp0108" Guid="5ac69551-c704-52b9-9d0e-5ea2cdfbb618">
+            <File Id="Fil0108" Name="22.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\22.jpg" />
+          </Component>
+          <Component Id="Cmp0109" Guid="97da9b7f-fb26-5f18-b922-da8ed449e460">
+            <File Id="Fil0109" Name="23.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\23.jpg" />
+          </Component>
+          <Component Id="Cmp0110" Guid="6ed97a99-ff42-5337-88e2-6158533e831c">
+            <File Id="Fil0110" Name="24.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\24.jpg" />
+          </Component>
+          <Component Id="Cmp0111" Guid="f395fb92-f159-5a1f-bbdc-b47afe7ee239">
+            <File Id="Fil0111" Name="25.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\25.jpg" />
+          </Component>
+          <Component Id="Cmp0112" Guid="d4424228-e1a7-505d-bbcb-30ca490ee0ac">
+            <File Id="Fil0112" Name="26.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\26.jpg" />
+          </Component>
+          <Component Id="Cmp0113" Guid="cbae590b-9d55-5eb6-9674-fdae2e63dbde">
+            <File Id="Fil0113" Name="27.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\27.jpg" />
+          </Component>
+          <Component Id="Cmp0114" Guid="b508ab53-b635-5ea5-825a-8c430b97902c">
+            <File Id="Fil0114" Name="28.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\28.jpg" />
+          </Component>
+          <Component Id="Cmp0115" Guid="2046a9ae-bcf7-58f2-8ea8-4afa61b77eeb">
+            <File Id="Fil0115" Name="29.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\29.jpg" />
+          </Component>
+          <Component Id="Cmp0116" Guid="c5487aa1-f7ba-5800-a768-3f15552f684c">
+            <File Id="Fil0116" Name="3.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\3.jpg" />
+          </Component>
+          <Component Id="Cmp0117" Guid="6785e851-fc30-541a-b742-563da605d244">
+            <File Id="Fil0117" Name="30.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\30.jpg" />
+          </Component>
+          <Component Id="Cmp0118" Guid="bc7a78ea-2f30-5058-b23c-3cb75758f92e">
+            <File Id="Fil0118" Name="31.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\31.jpg" />
+          </Component>
+          <Component Id="Cmp0119" Guid="a6e1dab4-6af0-53c6-99d4-9f0b8758179f">
+            <File Id="Fil0119" Name="32.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\32.jpg" />
+          </Component>
+          <Component Id="Cmp0120" Guid="17d0c5c1-a568-5cbc-938b-2b3abe9315b7">
+            <File Id="Fil0120" Name="33.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\33.jpg" />
+          </Component>
+          <Component Id="Cmp0121" Guid="5ebb602f-a826-502b-8469-6190dedf4c56">
+            <File Id="Fil0121" Name="34.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\34.jpg" />
+          </Component>
+          <Component Id="Cmp0122" Guid="3eae3081-9240-5e72-8b6e-79a7e8c0a29d">
+            <File Id="Fil0122" Name="35.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\35.jpg" />
+          </Component>
+          <Component Id="Cmp0123" Guid="e722a5e6-7151-573e-abf9-4d1a0becb9d8">
+            <File Id="Fil0123" Name="36.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\36.jpg" />
+          </Component>
+          <Component Id="Cmp0124" Guid="86adf4e1-57ec-5290-b5f6-f0e7fb0dc6be">
+            <File Id="Fil0124" Name="37.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\37.jpg" />
+          </Component>
+          <Component Id="Cmp0125" Guid="413f5736-26b5-55bb-b307-6c3ce05b9696">
+            <File Id="Fil0125" Name="38.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\38.jpg" />
+          </Component>
+          <Component Id="Cmp0126" Guid="2fd560ec-fc12-5997-bb2b-bee7d17c45d7">
+            <File Id="Fil0126" Name="39.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\39.jpg" />
+          </Component>
+          <Component Id="Cmp0127" Guid="36d627fd-cbcb-598f-817c-dc8a1c451408">
+            <File Id="Fil0127" Name="4.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\4.jpg" />
+          </Component>
+          <Component Id="Cmp0128" Guid="70c851c1-126c-57ae-9d2d-60be4a7f049f">
+            <File Id="Fil0128" Name="40.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\40.jpg" />
+          </Component>
+          <Component Id="Cmp0129" Guid="75fa714d-d0c9-5055-a894-c08b43f4b5a3">
+            <File Id="Fil0129" Name="41.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\41.jpg" />
+          </Component>
+          <Component Id="Cmp0130" Guid="79e81f51-5564-5bb9-9a63-b84c98467e92">
+            <File Id="Fil0130" Name="42.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\42.jpg" />
+          </Component>
+          <Component Id="Cmp0131" Guid="bba2d716-2336-5f82-bd86-3efbfb0c0740">
+            <File Id="Fil0131" Name="43.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\43.jpg" />
+          </Component>
+          <Component Id="Cmp0132" Guid="783a85d0-a020-5673-89f7-abc75605ff76">
+            <File Id="Fil0132" Name="44.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\44.jpg" />
+          </Component>
+          <Component Id="Cmp0133" Guid="6cec7da1-e0e6-572f-8407-dfca639723f0">
+            <File Id="Fil0133" Name="45.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\45.jpg" />
+          </Component>
+          <Component Id="Cmp0134" Guid="89223327-c7b9-54e1-a2bc-e2e7f0fd71ba">
+            <File Id="Fil0134" Name="46.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\46.jpg" />
+          </Component>
+          <Component Id="Cmp0135" Guid="39b07ed7-b391-5177-9d12-11a98113352a">
+            <File Id="Fil0135" Name="47.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\47.jpg" />
+          </Component>
+          <Component Id="Cmp0136" Guid="7e0073c8-2e3e-5610-9a16-94b724482b62">
+            <File Id="Fil0136" Name="48.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\48.jpg" />
+          </Component>
+          <Component Id="Cmp0137" Guid="50f35c4a-89a0-580a-8e1d-9dd5fbd95c34">
+            <File Id="Fil0137" Name="49.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\49.jpg" />
+          </Component>
+          <Component Id="Cmp0138" Guid="4e954c97-4867-577a-b181-bcf9c047a2bc">
+            <File Id="Fil0138" Name="5.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\5.jpg" />
+          </Component>
+          <Component Id="Cmp0139" Guid="88bbef25-6eac-52ec-9873-8c04aafc720e">
+            <File Id="Fil0139" Name="50.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\50.jpg" />
+          </Component>
+          <Component Id="Cmp0140" Guid="e1720270-96c8-5179-9bc9-732e08444bea">
+            <File Id="Fil0140" Name="51.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\51.jpg" />
+          </Component>
+          <Component Id="Cmp0141" Guid="0af30e19-3739-5902-90e7-8a98f9cc3607">
+            <File Id="Fil0141" Name="52.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\52.jpg" />
+          </Component>
+          <Component Id="Cmp0142" Guid="5e1b0243-e979-578f-bca7-f6f512591004">
+            <File Id="Fil0142" Name="6.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\6.jpg" />
+          </Component>
+          <Component Id="Cmp0143" Guid="ba356bc3-2601-57d8-9ae5-16ce97b07441">
+            <File Id="Fil0143" Name="7.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\7.jpg" />
+          </Component>
+          <Component Id="Cmp0144" Guid="3c270601-0895-540f-a487-5c7e3348154d">
+            <File Id="Fil0144" Name="8.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\8.jpg" />
+          </Component>
+          <Component Id="Cmp0145" Guid="ee550ea6-6988-54e7-a1ed-b9b8f39f24d9">
+            <File Id="Fil0145" Name="9.jpg" Source="..\portable\Improve Memory 2.0\Pictures\cards\9.jpg" />
+          </Component>
+        </Directory>
+        <Component Id="Cmp0012" Guid="28ce956e-c820-51ae-8af0-797204088af2">
+          <File Id="Fil0012" Name="1.jpg" Source="..\portable\Improve Memory 2.0\Pictures\1.jpg" />
+        </Component>
+        <Component Id="Cmp0013" Guid="667b7bac-bc0d-5152-a3a2-87763309bca3">
+          <File Id="Fil0013" Name="10.jpg" Source="..\portable\Improve Memory 2.0\Pictures\10.jpg" />
+        </Component>
+        <Component Id="Cmp0014" Guid="daa2fc8f-474b-5359-9e4f-7adf86c41dc6">
+          <File Id="Fil0014" Name="11.jpg" Source="..\portable\Improve Memory 2.0\Pictures\11.jpg" />
+        </Component>
+        <Component Id="Cmp0015" Guid="ecc1d101-83cb-5b25-9966-b76d62cb8d70">
+          <File Id="Fil0015" Name="12.jpg" Source="..\portable\Improve Memory 2.0\Pictures\12.jpg" />
+        </Component>
+        <Component Id="Cmp0016" Guid="52184e0f-a8d4-5eb2-a02f-d4e8d51ee2b7">
+          <File Id="Fil0016" Name="13.JPG" Source="..\portable\Improve Memory 2.0\Pictures\13.JPG" />
+        </Component>
+        <Component Id="Cmp0017" Guid="23e28fda-869d-5c97-a023-65ec1187e938">
+          <File Id="Fil0017" Name="14.jpg" Source="..\portable\Improve Memory 2.0\Pictures\14.jpg" />
+        </Component>
+        <Component Id="Cmp0018" Guid="9a8fcf2f-ce36-5ba0-b9c2-d275047ab978">
+          <File Id="Fil0018" Name="15.jpg" Source="..\portable\Improve Memory 2.0\Pictures\15.jpg" />
+        </Component>
+        <Component Id="Cmp0019" Guid="afe5c681-8e43-57d2-abdc-c4f61d21110e">
+          <File Id="Fil0019" Name="16.jpg" Source="..\portable\Improve Memory 2.0\Pictures\16.jpg" />
+        </Component>
+        <Component Id="Cmp0020" Guid="a71ddbe4-5a29-51ca-be9d-c4146b80e9fb">
+          <File Id="Fil0020" Name="17.jpg" Source="..\portable\Improve Memory 2.0\Pictures\17.jpg" />
+        </Component>
+        <Component Id="Cmp0021" Guid="8a405503-60b4-5109-94c1-60a4a740a113">
+          <File Id="Fil0021" Name="18.jpg" Source="..\portable\Improve Memory 2.0\Pictures\18.jpg" />
+        </Component>
+        <Component Id="Cmp0022" Guid="f89573d3-a84d-57de-9095-2bf4dae757b3">
+          <File Id="Fil0022" Name="19.jpg" Source="..\portable\Improve Memory 2.0\Pictures\19.jpg" />
+        </Component>
+        <Component Id="Cmp0023" Guid="440ad5a5-870a-5447-96b4-4f7b3aab6211">
+          <File Id="Fil0023" Name="2.jpg" Source="..\portable\Improve Memory 2.0\Pictures\2.jpg" />
+        </Component>
+        <Component Id="Cmp0024" Guid="ec1104c2-5aa8-538e-ad0e-20bf28a44d3d">
+          <File Id="Fil0024" Name="20.jpg" Source="..\portable\Improve Memory 2.0\Pictures\20.jpg" />
+        </Component>
+        <Component Id="Cmp0025" Guid="23eee4d4-7f6c-51c9-a6ad-d4d11969986e">
+          <File Id="Fil0025" Name="21.jpg" Source="..\portable\Improve Memory 2.0\Pictures\21.jpg" />
+        </Component>
+        <Component Id="Cmp0026" Guid="f5118028-41f6-5f33-ade0-e71e6a4c4f90">
+          <File Id="Fil0026" Name="22.jpg" Source="..\portable\Improve Memory 2.0\Pictures\22.jpg" />
+        </Component>
+        <Component Id="Cmp0027" Guid="b376d1a9-8a7e-5907-a173-b2e20089a5dc">
+          <File Id="Fil0027" Name="23.jpg" Source="..\portable\Improve Memory 2.0\Pictures\23.jpg" />
+        </Component>
+        <Component Id="Cmp0028" Guid="f4d3c38c-3735-50e0-8565-93f5af6a153a">
+          <File Id="Fil0028" Name="24.jpg" Source="..\portable\Improve Memory 2.0\Pictures\24.jpg" />
+        </Component>
+        <Component Id="Cmp0029" Guid="c31d2384-9e34-5c4f-bc0e-b427c3afa7f3">
+          <File Id="Fil0029" Name="25.jpg" Source="..\portable\Improve Memory 2.0\Pictures\25.jpg" />
+        </Component>
+        <Component Id="Cmp0030" Guid="75bb1456-8fc3-5fd2-8930-a7b4e9561323">
+          <File Id="Fil0030" Name="26.jpg" Source="..\portable\Improve Memory 2.0\Pictures\26.jpg" />
+        </Component>
+        <Component Id="Cmp0031" Guid="cdb3076f-a09c-5bf6-b9ba-88c4cfb4b544">
+          <File Id="Fil0031" Name="27.jpg" Source="..\portable\Improve Memory 2.0\Pictures\27.jpg" />
+        </Component>
+        <Component Id="Cmp0032" Guid="ac66ad45-afc6-5c8c-9470-4d064ab1b0c3">
+          <File Id="Fil0032" Name="28.jpg" Source="..\portable\Improve Memory 2.0\Pictures\28.jpg" />
+        </Component>
+        <Component Id="Cmp0033" Guid="58ae3a7d-5775-5dc4-9734-cb33f34c9a25">
+          <File Id="Fil0033" Name="29.jpg" Source="..\portable\Improve Memory 2.0\Pictures\29.jpg" />
+        </Component>
+        <Component Id="Cmp0034" Guid="4c3664c9-0285-5461-aad3-fe4bcc8385e9">
+          <File Id="Fil0034" Name="3.jpg" Source="..\portable\Improve Memory 2.0\Pictures\3.jpg" />
+        </Component>
+        <Component Id="Cmp0035" Guid="b60f96b7-ef3a-58a8-9da8-e273d366250e">
+          <File Id="Fil0035" Name="30.jpg" Source="..\portable\Improve Memory 2.0\Pictures\30.jpg" />
+        </Component>
+        <Component Id="Cmp0036" Guid="0341929d-a3d4-501a-addd-8e531f7050eb">
+          <File Id="Fil0036" Name="31.jpg" Source="..\portable\Improve Memory 2.0\Pictures\31.jpg" />
+        </Component>
+        <Component Id="Cmp0037" Guid="6a82ae23-e572-579f-8d19-0465914c2579">
+          <File Id="Fil0037" Name="32.jpg" Source="..\portable\Improve Memory 2.0\Pictures\32.jpg" />
+        </Component>
+        <Component Id="Cmp0038" Guid="a86d0af9-bd54-52fb-8841-d45df7d5d8dd">
+          <File Id="Fil0038" Name="33.jpg" Source="..\portable\Improve Memory 2.0\Pictures\33.jpg" />
+        </Component>
+        <Component Id="Cmp0039" Guid="79931bbf-4e4a-5c76-a20e-5bbbd77bdf10">
+          <File Id="Fil0039" Name="34.jpg" Source="..\portable\Improve Memory 2.0\Pictures\34.jpg" />
+        </Component>
+        <Component Id="Cmp0040" Guid="488678e4-e240-547d-9615-a5ad8b536297">
+          <File Id="Fil0040" Name="35.jpg" Source="..\portable\Improve Memory 2.0\Pictures\35.jpg" />
+        </Component>
+        <Component Id="Cmp0041" Guid="c472c3fd-058e-5354-a158-bc91a6efb8ff">
+          <File Id="Fil0041" Name="36.jpg" Source="..\portable\Improve Memory 2.0\Pictures\36.jpg" />
+        </Component>
+        <Component Id="Cmp0042" Guid="22c02eeb-d84b-51af-ab37-8dcd68c3d4a9">
+          <File Id="Fil0042" Name="37.jpg" Source="..\portable\Improve Memory 2.0\Pictures\37.jpg" />
+        </Component>
+        <Component Id="Cmp0043" Guid="e90d2fb1-14ba-5496-b8e8-a9f39b82a303">
+          <File Id="Fil0043" Name="38.jpg" Source="..\portable\Improve Memory 2.0\Pictures\38.jpg" />
+        </Component>
+        <Component Id="Cmp0044" Guid="fc352423-2433-5664-8c3c-f9d1495d751b">
+          <File Id="Fil0044" Name="39.jpg" Source="..\portable\Improve Memory 2.0\Pictures\39.jpg" />
+        </Component>
+        <Component Id="Cmp0045" Guid="df621b03-5c5e-5990-875a-29bcba3d4538">
+          <File Id="Fil0045" Name="4.jpg" Source="..\portable\Improve Memory 2.0\Pictures\4.jpg" />
+        </Component>
+        <Component Id="Cmp0046" Guid="074ec150-84fd-5a38-8185-5c2f62278cf0">
+          <File Id="Fil0046" Name="40.jpg" Source="..\portable\Improve Memory 2.0\Pictures\40.jpg" />
+        </Component>
+        <Component Id="Cmp0047" Guid="14031529-2e50-5792-8b45-0da06b004ef8">
+          <File Id="Fil0047" Name="41.jpg" Source="..\portable\Improve Memory 2.0\Pictures\41.jpg" />
+        </Component>
+        <Component Id="Cmp0048" Guid="ea996a8d-ffff-5c3b-9d51-5273c0eb0513">
+          <File Id="Fil0048" Name="42.jpg" Source="..\portable\Improve Memory 2.0\Pictures\42.jpg" />
+        </Component>
+        <Component Id="Cmp0049" Guid="3792ad7d-130e-52e4-a08b-115ebc338dc0">
+          <File Id="Fil0049" Name="43.jpg" Source="..\portable\Improve Memory 2.0\Pictures\43.jpg" />
+        </Component>
+        <Component Id="Cmp0050" Guid="42be44ab-15c2-5512-8e23-7657a4a80fd2">
+          <File Id="Fil0050" Name="44.jpg" Source="..\portable\Improve Memory 2.0\Pictures\44.jpg" />
+        </Component>
+        <Component Id="Cmp0051" Guid="0c023c17-d1f9-570a-acf5-9e16dd1607e4">
+          <File Id="Fil0051" Name="45.jpg" Source="..\portable\Improve Memory 2.0\Pictures\45.jpg" />
+        </Component>
+        <Component Id="Cmp0052" Guid="d4e308dc-cf78-5e85-acc8-e17c9a3a7915">
+          <File Id="Fil0052" Name="46.jpg" Source="..\portable\Improve Memory 2.0\Pictures\46.jpg" />
+        </Component>
+        <Component Id="Cmp0053" Guid="f80f2be8-4a52-54ec-b0ce-ff2511fec5a7">
+          <File Id="Fil0053" Name="47.jpg" Source="..\portable\Improve Memory 2.0\Pictures\47.jpg" />
+        </Component>
+        <Component Id="Cmp0054" Guid="d572f85c-3aa2-5ff8-b631-91b9ed693aa4">
+          <File Id="Fil0054" Name="48.jpg" Source="..\portable\Improve Memory 2.0\Pictures\48.jpg" />
+        </Component>
+        <Component Id="Cmp0055" Guid="9da93d36-55fa-5f84-9131-f096d88e7e54">
+          <File Id="Fil0055" Name="49.jpg" Source="..\portable\Improve Memory 2.0\Pictures\49.jpg" />
+        </Component>
+        <Component Id="Cmp0056" Guid="103b58d9-c345-5f09-9af0-90f725ecc203">
+          <File Id="Fil0056" Name="5.jpg" Source="..\portable\Improve Memory 2.0\Pictures\5.jpg" />
+        </Component>
+        <Component Id="Cmp0057" Guid="5ea27e25-b236-5419-ae89-5b0875a71e51">
+          <File Id="Fil0057" Name="50.jpg" Source="..\portable\Improve Memory 2.0\Pictures\50.jpg" />
+        </Component>
+        <Component Id="Cmp0058" Guid="b4b81051-ff54-5e91-85cf-054f52baf997">
+          <File Id="Fil0058" Name="51.jpg" Source="..\portable\Improve Memory 2.0\Pictures\51.jpg" />
+        </Component>
+        <Component Id="Cmp0059" Guid="b099d121-73bf-5877-8677-10ab2b8aeba4">
+          <File Id="Fil0059" Name="52.jpg" Source="..\portable\Improve Memory 2.0\Pictures\52.jpg" />
+        </Component>
+        <Component Id="Cmp0060" Guid="36950324-e396-5923-a125-7313355e006b">
+          <File Id="Fil0060" Name="53.JPG" Source="..\portable\Improve Memory 2.0\Pictures\53.JPG" />
+        </Component>
+        <Component Id="Cmp0061" Guid="de870fcf-30c0-5e09-aa6c-bda461be384c">
+          <File Id="Fil0061" Name="54.jpg" Source="..\portable\Improve Memory 2.0\Pictures\54.jpg" />
+        </Component>
+        <Component Id="Cmp0062" Guid="8b533daa-b708-5e66-9b3b-14c807a10d3c">
+          <File Id="Fil0062" Name="55.jpg" Source="..\portable\Improve Memory 2.0\Pictures\55.jpg" />
+        </Component>
+        <Component Id="Cmp0063" Guid="bee6e238-46a7-57d7-ae22-38984c85f2ba">
+          <File Id="Fil0063" Name="56.jpg" Source="..\portable\Improve Memory 2.0\Pictures\56.jpg" />
+        </Component>
+        <Component Id="Cmp0064" Guid="af9d2d99-8374-50d3-982e-db161f3319da">
+          <File Id="Fil0064" Name="57.jpg" Source="..\portable\Improve Memory 2.0\Pictures\57.jpg" />
+        </Component>
+        <Component Id="Cmp0065" Guid="f789e6ef-8065-5fea-b6fe-50b358d3dcc8">
+          <File Id="Fil0065" Name="58.jpg" Source="..\portable\Improve Memory 2.0\Pictures\58.jpg" />
+        </Component>
+        <Component Id="Cmp0066" Guid="1146afa0-0712-51a5-ad77-45c034d1ad43">
+          <File Id="Fil0066" Name="59.jpg" Source="..\portable\Improve Memory 2.0\Pictures\59.jpg" />
+        </Component>
+        <Component Id="Cmp0067" Guid="914d7c09-bcb8-5c31-ac1e-4462c8132bb9">
+          <File Id="Fil0067" Name="6.jpg" Source="..\portable\Improve Memory 2.0\Pictures\6.jpg" />
+        </Component>
+        <Component Id="Cmp0068" Guid="29c21ec9-b968-50ec-8b18-1352dd87069f">
+          <File Id="Fil0068" Name="60.jpg" Source="..\portable\Improve Memory 2.0\Pictures\60.jpg" />
+        </Component>
+        <Component Id="Cmp0069" Guid="59268151-da64-5361-a872-be15d07479d2">
+          <File Id="Fil0069" Name="61.jpg" Source="..\portable\Improve Memory 2.0\Pictures\61.jpg" />
+        </Component>
+        <Component Id="Cmp0070" Guid="95068a3e-901e-5710-bdd1-4f1e6d1003c0">
+          <File Id="Fil0070" Name="62.jpg" Source="..\portable\Improve Memory 2.0\Pictures\62.jpg" />
+        </Component>
+        <Component Id="Cmp0071" Guid="d3fa1ba6-d2be-5618-b9e4-b81200863d76">
+          <File Id="Fil0071" Name="63.jpg" Source="..\portable\Improve Memory 2.0\Pictures\63.jpg" />
+        </Component>
+        <Component Id="Cmp0072" Guid="969fc565-8e19-5700-a60e-caa4771cf38a">
+          <File Id="Fil0072" Name="64.jpg" Source="..\portable\Improve Memory 2.0\Pictures\64.jpg" />
+        </Component>
+        <Component Id="Cmp0073" Guid="4ca97fec-74ad-50f4-b420-e062f0f0a120">
+          <File Id="Fil0073" Name="65.jpg" Source="..\portable\Improve Memory 2.0\Pictures\65.jpg" />
+        </Component>
+        <Component Id="Cmp0074" Guid="8fae8eed-664c-5194-b78f-16f628de2ddf">
+          <File Id="Fil0074" Name="66.jpg" Source="..\portable\Improve Memory 2.0\Pictures\66.jpg" />
+        </Component>
+        <Component Id="Cmp0075" Guid="aa388669-f413-50e7-b692-1846a3712533">
+          <File Id="Fil0075" Name="67.jpg" Source="..\portable\Improve Memory 2.0\Pictures\67.jpg" />
+        </Component>
+        <Component Id="Cmp0076" Guid="40053add-2734-54a0-bc6a-9ae1e60a315a">
+          <File Id="Fil0076" Name="68.jpg" Source="..\portable\Improve Memory 2.0\Pictures\68.jpg" />
+        </Component>
+        <Component Id="Cmp0077" Guid="d7a1f497-2909-52f9-b9ae-b8840211e6b8">
+          <File Id="Fil0077" Name="69.jpg" Source="..\portable\Improve Memory 2.0\Pictures\69.jpg" />
+        </Component>
+        <Component Id="Cmp0078" Guid="4ce9bb67-4e4a-514b-985f-4118204bae15">
+          <File Id="Fil0078" Name="7.jpg" Source="..\portable\Improve Memory 2.0\Pictures\7.jpg" />
+        </Component>
+        <Component Id="Cmp0079" Guid="02281b89-2930-5a05-b020-8aec4dbb2cb1">
+          <File Id="Fil0079" Name="70.jpg" Source="..\portable\Improve Memory 2.0\Pictures\70.jpg" />
+        </Component>
+        <Component Id="Cmp0080" Guid="ea7eb1c1-c60d-563d-8e83-863d6a2455ca">
+          <File Id="Fil0080" Name="71.jpg" Source="..\portable\Improve Memory 2.0\Pictures\71.jpg" />
+        </Component>
+        <Component Id="Cmp0081" Guid="86fc79ed-790c-53d0-a6e5-8cba604f476b">
+          <File Id="Fil0081" Name="72.jpg" Source="..\portable\Improve Memory 2.0\Pictures\72.jpg" />
+        </Component>
+        <Component Id="Cmp0082" Guid="9a26f3e9-56c5-5bf4-8744-73ef990915d2">
+          <File Id="Fil0082" Name="73.JPG" Source="..\portable\Improve Memory 2.0\Pictures\73.JPG" />
+        </Component>
+        <Component Id="Cmp0083" Guid="4d7e423d-adfa-57e7-b062-62252e6c13aa">
+          <File Id="Fil0083" Name="74.jpg" Source="..\portable\Improve Memory 2.0\Pictures\74.jpg" />
+        </Component>
+        <Component Id="Cmp0084" Guid="b1e8b1e9-11be-5e98-89d0-90407473a683">
+          <File Id="Fil0084" Name="75.jpg" Source="..\portable\Improve Memory 2.0\Pictures\75.jpg" />
+        </Component>
+        <Component Id="Cmp0085" Guid="0d482af9-3cc0-550f-b5e9-b8078df09e0d">
+          <File Id="Fil0085" Name="76.jpg" Source="..\portable\Improve Memory 2.0\Pictures\76.jpg" />
+        </Component>
+        <Component Id="Cmp0086" Guid="59e23256-fd7b-58f7-a646-bedc868dddd4">
+          <File Id="Fil0086" Name="77.jpg" Source="..\portable\Improve Memory 2.0\Pictures\77.jpg" />
+        </Component>
+        <Component Id="Cmp0087" Guid="ba260e1c-b56b-5691-90dd-b306ef7529f0">
+          <File Id="Fil0087" Name="78.jpg" Source="..\portable\Improve Memory 2.0\Pictures\78.jpg" />
+        </Component>
+        <Component Id="Cmp0088" Guid="b94551e1-2f7f-513c-b207-846cb33d13d5">
+          <File Id="Fil0088" Name="79.jpg" Source="..\portable\Improve Memory 2.0\Pictures\79.jpg" />
+        </Component>
+        <Component Id="Cmp0089" Guid="306de33c-5b5a-528a-aa8a-0839d61e7046">
+          <File Id="Fil0089" Name="8.jpg" Source="..\portable\Improve Memory 2.0\Pictures\8.jpg" />
+        </Component>
+        <Component Id="Cmp0090" Guid="71401bf5-2f42-5a7f-a927-0adbf5ecc632">
+          <File Id="Fil0090" Name="80.jpg" Source="..\portable\Improve Memory 2.0\Pictures\80.jpg" />
+        </Component>
+        <Component Id="Cmp0091" Guid="598e9b37-1528-5a34-abec-6f7c90a4f5a0">
+          <File Id="Fil0091" Name="81.jpg" Source="..\portable\Improve Memory 2.0\Pictures\81.jpg" />
+        </Component>
+        <Component Id="Cmp0092" Guid="2ec2bcad-f646-5d78-ac0c-74d03d33c737">
+          <File Id="Fil0092" Name="82.jpg" Source="..\portable\Improve Memory 2.0\Pictures\82.jpg" />
+        </Component>
+        <Component Id="Cmp0093" Guid="9e1c6e3a-973a-5cff-9cd5-ab0fa0499cb3">
+          <File Id="Fil0093" Name="9.jpg" Source="..\portable\Improve Memory 2.0\Pictures\9.jpg" />
+        </Component>
+      </Directory>
+      <Component Id="Cmp0001" Guid="e9a792ec-9af7-5b00-bdd4-901bf79c0be3">
+        <File Id="Fil0001" Name="Fix-Windows11-ScriptError.reg" Source="..\portable\Improve Memory 2.0\Fix-Windows11-ScriptError.reg" />
+      </Component>
+      <Component Id="Cmp0002" Guid="ba712a9d-0f7b-5cf0-88db-50e1eee2fe56">
+        <File Id="Fil0002" Name="Improve_Memory_2.chm" Source="..\portable\Improve Memory 2.0\Improve_Memory_2.chm" />
+      </Component>
+      <Component Id="Cmp0003" Guid="7a80c418-b3a6-50d1-9f3a-ea3bf1830431">
+        <File Id="Fil0003" Name="Install-Windows11-Fix.ps1" Source="..\portable\Improve Memory 2.0\Install-Windows11-Fix.ps1" />
+      </Component>
+      <Component Id="Cmp0004" Guid="7b8ec962-3f14-59e8-9312-1e9b9d893bac">
+        <File Id="Fil0004" Name="Launch-ImproveMemory-Windows11.bat" Source="..\portable\Improve Memory 2.0\Launch-ImproveMemory-Windows11.bat" />
+      </Component>
+      <Component Id="Cmp0005" Guid="e85d3da4-b867-5e93-9075-1cfc0f12c61e">
+        <File Id="Fil0005" Name="MMaster.exe" Source="..\portable\Improve Memory 2.0\MMaster.exe" />
+      </Component>
+      <Component Id="Cmp0011" Guid="22668384-7f83-5a60-9902-1fe0facdb367">
+        <File Id="Fil0011" Name="Options.ini" Source="..\portable\Improve Memory 2.0\Options.ini" />
+      </Component>
+      <Component Id="Cmp0146" Guid="8f2a5162-cac8-5279-8036-f5628d5ba602">
+        <File Id="Fil0146" Name="PM.jpg" Source="..\portable\Improve Memory 2.0\PM.jpg" />
+      </Component>
+      <Component Id="Cmp0147" Guid="fb86e9ab-e8c3-5f8f-8ce0-6806fa7f486b">
+        <File Id="Fil0147" Name="README-Windows11-Fix.txt" Source="..\portable\Improve Memory 2.0\README-Windows11-Fix.txt" />
+      </Component>
+      <Component Id="Cmp0148" Guid="57b9a3e9-3289-5db0-bfc7-63e5e972dd13">
+        <File Id="Fil0148" Name="Server.ini" Source="..\portable\Improve Memory 2.0\Server.ini" />
+      </Component>
+      <Component Id="Cmp0149" Guid="4e4c5ec2-51ba-5fe5-883d-e2c61edb1b57">
+        <File Id="Fil0149" Name="Stats" Source="..\portable\Improve Memory 2.0\Stats" />
+      </Component>
+      <Component Id="Cmp0150" Guid="38edca94-be03-5a1e-94e9-3aa94001b207">
+        <File Id="Fil0150" Name="StatsList" Source="..\portable\Improve Memory 2.0\StatsList" />
+      </Component>
+      <Component Id="Cmp0151" Guid="5cb20b27-3bfe-5afe-bca9-987a23689610">
+        <File Id="Fil0151" Name="window.html" Source="..\portable\Improve Memory 2.0\window.html" />
+      </Component>
+    </DirectoryRef>
+    <ComponentGroup Id="AppFiles">
+      <ComponentRef Id="Cmp0001" />
+      <ComponentRef Id="Cmp0002" />
+      <ComponentRef Id="Cmp0003" />
+      <ComponentRef Id="Cmp0004" />
+      <ComponentRef Id="Cmp0005" />
+      <ComponentRef Id="Cmp0006" />
+      <ComponentRef Id="Cmp0007" />
+      <ComponentRef Id="Cmp0008" />
+      <ComponentRef Id="Cmp0009" />
+      <ComponentRef Id="Cmp0010" />
+      <ComponentRef Id="Cmp0011" />
+      <ComponentRef Id="Cmp0012" />
+      <ComponentRef Id="Cmp0013" />
+      <ComponentRef Id="Cmp0014" />
+      <ComponentRef Id="Cmp0015" />
+      <ComponentRef Id="Cmp0016" />
+      <ComponentRef Id="Cmp0017" />
+      <ComponentRef Id="Cmp0018" />
+      <ComponentRef Id="Cmp0019" />
+      <ComponentRef Id="Cmp0020" />
+      <ComponentRef Id="Cmp0021" />
+      <ComponentRef Id="Cmp0022" />
+      <ComponentRef Id="Cmp0023" />
+      <ComponentRef Id="Cmp0024" />
+      <ComponentRef Id="Cmp0025" />
+      <ComponentRef Id="Cmp0026" />
+      <ComponentRef Id="Cmp0027" />
+      <ComponentRef Id="Cmp0028" />
+      <ComponentRef Id="Cmp0029" />
+      <ComponentRef Id="Cmp0030" />
+      <ComponentRef Id="Cmp0031" />
+      <ComponentRef Id="Cmp0032" />
+      <ComponentRef Id="Cmp0033" />
+      <ComponentRef Id="Cmp0034" />
+      <ComponentRef Id="Cmp0035" />
+      <ComponentRef Id="Cmp0036" />
+      <ComponentRef Id="Cmp0037" />
+      <ComponentRef Id="Cmp0038" />
+      <ComponentRef Id="Cmp0039" />
+      <ComponentRef Id="Cmp0040" />
+      <ComponentRef Id="Cmp0041" />
+      <ComponentRef Id="Cmp0042" />
+      <ComponentRef Id="Cmp0043" />
+      <ComponentRef Id="Cmp0044" />
+      <ComponentRef Id="Cmp0045" />
+      <ComponentRef Id="Cmp0046" />
+      <ComponentRef Id="Cmp0047" />
+      <ComponentRef Id="Cmp0048" />
+      <ComponentRef Id="Cmp0049" />
+      <ComponentRef Id="Cmp0050" />
+      <ComponentRef Id="Cmp0051" />
+      <ComponentRef Id="Cmp0052" />
+      <ComponentRef Id="Cmp0053" />
+      <ComponentRef Id="Cmp0054" />
+      <ComponentRef Id="Cmp0055" />
+      <ComponentRef Id="Cmp0056" />
+      <ComponentRef Id="Cmp0057" />
+      <ComponentRef Id="Cmp0058" />
+      <ComponentRef Id="Cmp0059" />
+      <ComponentRef Id="Cmp0060" />
+      <ComponentRef Id="Cmp0061" />
+      <ComponentRef Id="Cmp0062" />
+      <ComponentRef Id="Cmp0063" />
+      <ComponentRef Id="Cmp0064" />
+      <ComponentRef Id="Cmp0065" />
+      <ComponentRef Id="Cmp0066" />
+      <ComponentRef Id="Cmp0067" />
+      <ComponentRef Id="Cmp0068" />
+      <ComponentRef Id="Cmp0069" />
+      <ComponentRef Id="Cmp0070" />
+      <ComponentRef Id="Cmp0071" />
+      <ComponentRef Id="Cmp0072" />
+      <ComponentRef Id="Cmp0073" />
+      <ComponentRef Id="Cmp0074" />
+      <ComponentRef Id="Cmp0075" />
+      <ComponentRef Id="Cmp0076" />
+      <ComponentRef Id="Cmp0077" />
+      <ComponentRef Id="Cmp0078" />
+      <ComponentRef Id="Cmp0079" />
+      <ComponentRef Id="Cmp0080" />
+      <ComponentRef Id="Cmp0081" />
+      <ComponentRef Id="Cmp0082" />
+      <ComponentRef Id="Cmp0083" />
+      <ComponentRef Id="Cmp0084" />
+      <ComponentRef Id="Cmp0085" />
+      <ComponentRef Id="Cmp0086" />
+      <ComponentRef Id="Cmp0087" />
+      <ComponentRef Id="Cmp0088" />
+      <ComponentRef Id="Cmp0089" />
+      <ComponentRef Id="Cmp0090" />
+      <ComponentRef Id="Cmp0091" />
+      <ComponentRef Id="Cmp0092" />
+      <ComponentRef Id="Cmp0093" />
+      <ComponentRef Id="Cmp0094" />
+      <ComponentRef Id="Cmp0095" />
+      <ComponentRef Id="Cmp0096" />
+      <ComponentRef Id="Cmp0097" />
+      <ComponentRef Id="Cmp0098" />
+      <ComponentRef Id="Cmp0099" />
+      <ComponentRef Id="Cmp0100" />
+      <ComponentRef Id="Cmp0101" />
+      <ComponentRef Id="Cmp0102" />
+      <ComponentRef Id="Cmp0103" />
+      <ComponentRef Id="Cmp0104" />
+      <ComponentRef Id="Cmp0105" />
+      <ComponentRef Id="Cmp0106" />
+      <ComponentRef Id="Cmp0107" />
+      <ComponentRef Id="Cmp0108" />
+      <ComponentRef Id="Cmp0109" />
+      <ComponentRef Id="Cmp0110" />
+      <ComponentRef Id="Cmp0111" />
+      <ComponentRef Id="Cmp0112" />
+      <ComponentRef Id="Cmp0113" />
+      <ComponentRef Id="Cmp0114" />
+      <ComponentRef Id="Cmp0115" />
+      <ComponentRef Id="Cmp0116" />
+      <ComponentRef Id="Cmp0117" />
+      <ComponentRef Id="Cmp0118" />
+      <ComponentRef Id="Cmp0119" />
+      <ComponentRef Id="Cmp0120" />
+      <ComponentRef Id="Cmp0121" />
+      <ComponentRef Id="Cmp0122" />
+      <ComponentRef Id="Cmp0123" />
+      <ComponentRef Id="Cmp0124" />
+      <ComponentRef Id="Cmp0125" />
+      <ComponentRef Id="Cmp0126" />
+      <ComponentRef Id="Cmp0127" />
+      <ComponentRef Id="Cmp0128" />
+      <ComponentRef Id="Cmp0129" />
+      <ComponentRef Id="Cmp0130" />
+      <ComponentRef Id="Cmp0131" />
+      <ComponentRef Id="Cmp0132" />
+      <ComponentRef Id="Cmp0133" />
+      <ComponentRef Id="Cmp0134" />
+      <ComponentRef Id="Cmp0135" />
+      <ComponentRef Id="Cmp0136" />
+      <ComponentRef Id="Cmp0137" />
+      <ComponentRef Id="Cmp0138" />
+      <ComponentRef Id="Cmp0139" />
+      <ComponentRef Id="Cmp0140" />
+      <ComponentRef Id="Cmp0141" />
+      <ComponentRef Id="Cmp0142" />
+      <ComponentRef Id="Cmp0143" />
+      <ComponentRef Id="Cmp0144" />
+      <ComponentRef Id="Cmp0145" />
+      <ComponentRef Id="Cmp0146" />
+      <ComponentRef Id="Cmp0147" />
+      <ComponentRef Id="Cmp0148" />
+      <ComponentRef Id="Cmp0149" />
+      <ComponentRef Id="Cmp0150" />
+      <ComponentRef Id="Cmp0151" />
+    </ComponentGroup>
+  </Fragment>
+</Wix>
